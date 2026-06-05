@@ -1,0 +1,26 @@
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data and logs
+data/roads.csv
+outputs/
+*.log
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/local.properties
+.env
+.DS_Store
+
+# IDE and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
